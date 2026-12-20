@@ -1,0 +1,35 @@
+[tool.uv]
+package = false
+[project]
+name = "production-llm-fine-tuning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "AliQafarov100", email = "aliqafarov27@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=5.2.0",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.4",
+    "pyyaml>=6.0.5",
+    "scikit-learn>=1.10.0",
+    "seaborn>=0.13.2",
+]
+
+[project.scripts]
+production-llm-fine-tuning = "production_llm_fine_tuning:main"
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
